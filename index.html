@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home Page</title>
+    <link rel="icon" type="image/x-icon" href="fav.png" />
+
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <header>
+      <img src="Logo.png" alt="Logo" class="logo" />
+      <h1 class="header-text">Retro Games Musuem</h1>
+    </header>
+
+    <nav>
+      <a href="index.html" class="home">Home</a>
+      <a href="pong.html" class="pong">Pong</a>
+      <a href="space.html" class="space">Space Invaders</a>
+      <a href="war.html" class="war">War Maze</a>
+      <a href="kong.html" class="kong">Donkey kong</a>
+      <a href="contact.html" class="contact">contact</a>
+    </nav>
+
+    <main>
+      <div class="hero">
+        <div class="hero-media">
+          <video id="heroVideo" autoplay muted playsinline loop>
+            <source src="Mario.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="hero-text">
+          <p class="intro-text">
+            The Retro Games Museum is dedicated to preserving and celebrating
+            classic video games from the past. Our collection features iconic
+            titles that have shaped the gaming industry and continue to
+            captivate players of all ages. Explore our exhibits, learn about the
+            history of gaming, and relive the nostalgia of your favorite retro
+            games!
+          </p>
+        </div>
+      </div>
+
+      <table>
+        <tr>
+          <th>Game</th>
+          <th>Release Year</th>
+          <th>Money Made</th>
+          <th>Creator</th>
+        </tr>
+        <tr>
+          <td>Pong</td>
+          <td>1972</td>
+          <td class="text">$150 Million+</td>
+          <td>Allan Alcorn</td>
+        </tr>
+        <tr>
+          <td>Space Invaders</td>
+          <td>1978</td>
+          <td class="text">$13 Billion+</td>
+          <td>Tomohiro Nishikado</td>
+        </tr>
+        <tr>
+          <td>War Maze</td>
+          <td>1974</td>
+          <td class="text">$0-100,000+</td>
+          <td>Steve Colley, Greg Thompson, and Howard Palmer</td>
+        </tr>
+        <tr>
+          <td>Donkey Kong</td>
+          <td>1981</td>
+          <td class="text">$10 Billion+</td>
+          <td>Shigeru Miyamoto</td>
+        </tr>
+      </table>
+    </main>
+
+    <footer>
+      <p>© 2025 Retro Games Museum. All rights reserved.</p>
+    </footer>
+
+    <script>
+      const v = document.getElementById("heroVideo");
+      if (v) v.play().catch(() => {});
+    </script>
+  </body>
+</html>

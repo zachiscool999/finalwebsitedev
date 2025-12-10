@@ -1,0 +1,484 @@
+header {
+  color: rgb(255, 255, 255);
+  font-family: "Courier New", Courier, "Lucida Console", monospace;
+  font-size: 40px;
+  font-style: italic;
+  text-shadow: 5px 5px 10px black;
+
+  background-image: url("RetroColor.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  height: 150px;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  border-bottom: 5px dashed black;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffe497;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo,
+.ball {
+  height: 150px;
+}
+@font-face {
+  font-family: "Flagfies";
+
+  src: url("fonts/Flagfies.woff2") format("woff2"),
+    url("fonts/Flagfies.woff") format("woff"),
+    url("fonts/Flagfies.ttf") format("truetype");
+  font-display: swap;
+}
+.header-text {
+  margin-left: 100px;
+}
+h1 {
+  font-family: "Flagfies";
+}
+
+.home,
+.pong,
+.space,
+.war,
+.kong,
+.contact {
+  font-family: "Press Start 2P";
+  font-size: 15px;
+  color: black;
+  background-color: #c2c2c2;
+  border: 4px solid #0fc3ff;
+  padding: 12px 20px;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0 #8ded51;
+  transition: all 0.2s ease;
+  position: relative;
+  border-radius: 100px;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+nav a {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  box-sizing: border-box;
+  max-width: 200px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+:root {
+  --content-max: 1100px;
+  --gutter: 20px;
+  --mobile-break: 900px;
+}
+
+main {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--gutter);
+  box-sizing: border-box;
+}
+
+.hero {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.hero-media video,
+video#heroVideo {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  object-fit: contain;
+  flex: 0 0 48%;
+}
+
+.hero-text {
+  flex: 1 1 48%;
+  min-width: 220px;
+  display: flex;
+  align-items: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-sizing: border-box;
+  overflow: auto;
+  display: block;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding: 8px 12px;
+  box-sizing: border-box;
+}
+nav a {
+  flex: 1 1 140px;
+  min-width: 110px;
+  text-align: center;
+}
+
+@media (max-width: var(--mobile-break)) {
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-media video {
+    max-width: 100%;
+    width: 100%;
+    flex: 0 0 auto;
+  }
+  .hero-text {
+    padding-top: 8px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  nav a {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  .intro-text {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .contact-layout,
+  .contact-left,
+  .contact-right {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  table {
+    font-size: 14px;
+  }
+}
+
+video {
+  border: 8px solid #333;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  background: #000;
+  max-width: 100%;
+  width: clamp(240px, 40vw, 400px);
+  height: auto;
+  float: none;
+  margin: 0;
+  display: block;
+}
+.pongText,
+.intro-text {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 30px;
+  line-height: 1.6;
+  color: #333;
+  margin: 20px;
+  flex: 1 1 320px;
+  min-width: 220px;
+  box-sizing: border-box;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+footer {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #fff58b;
+}
+.pongImage {
+  height: 350px;
+  border: 3px solid #e0d6c2;
+  border-radius: 6px;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.15);
+  background-color: #fdfaf5;
+  filter: sepia(0.1) contrast(1.05) brightness(0.98);
+  transition: box-shadow 0.3s ease;
+  float: left;
+}
+
+.pongImage:hover {
+  box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.25);
+}
+th:nth-child(1),
+td:nth-child(1) {
+  background-color: #50af84;
+}
+th:nth-child(2),
+td:nth-child(2) {
+  background-color: #f23416;
+}
+th:nth-child(3),
+td:nth-child(3) {
+  background-color: #ffffb0;
+}
+th:nth-child(4),
+td:nth-child(4) {
+  background-color: #3ec3ff;
+}
+table,
+.pong-table {
+  clear: both;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin: 16px 0;
+  border-collapse: collapse;
+  flex: 1 1 100%;
+}
+table td:nth-child(1) {
+  background-color: #50af84;
+}
+table td:nth-child(2) {
+  background-color: #f23416;
+}
+
+table th,
+table td {
+  padding: 8px 10px;
+  border: 1px solid #000000;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  main {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pongImage {
+    float: none;
+    display: block;
+    margin: 0 auto 12px;
+    width: clamp(200px, 60vw, 350px);
+    height: auto;
+  }
+
+  .pongText,
+  .intro-text {
+    margin: 8px 12px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}
+
+@media (min-width: 901px) {
+  table,
+  .pong-table {
+    clear: both;
+    width: 100%;
+  }
+}
+h3 {
+  color: #006646;
+}
+label {
+  float: left;
+  display: block;
+  text-align: right;
+  width: 125px;
+  padding-right: 2em;
+}
+input,
+textarea {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.contact-layout {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 20px;
+}
+
+.contact-left {
+  flex: 1 1 520px;
+  min-width: 280px;
+  max-width: 900px;
+}
+
+.contact-right {
+  flex: 0 0 360px;
+  min-width: 260px;
+  box-sizing: border-box;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.contact-form .form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-form label {
+  float: none;
+  display: block;
+  width: auto;
+  text-align: left;
+  padding-right: 0;
+  font-weight: 700;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.submit-btn {
+  padding: 10px 18px;
+  background: #0fc3ff;
+  color: #000;
+  border: 2px solid #000;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: uppercase;
+  align-self: flex-start;
+}
+
+.creator-card {
+  margin-top: 12px;
+  background: #fffef0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e0c9;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+
+  --card-img-max-height: 420px;
+}
+
+.creator-image {
+  width: 100%;
+  height: auto;
+  max-height: var(--card-img-max-height);
+  display: block;
+  margin-bottom: 10px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.creator-bio,
+.creator-intro,
+.creator-more {
+  margin: 8px 0 0 0;
+  color: #333;
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .contact-layout {
+    flex-direction: column;
+    padding: 12px;
+  }
+  .contact-right {
+    flex: 1 1 auto;
+    max-width: none;
+  }
+  .submit-btn {
+    width: 100%;
+    align-self: stretch;
+  }
+}
+
+.creator-contact-box {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e0c9;
+  margin-top: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.creator-contact-box .creator-link {
+  color: #0a58ca;
+  text-decoration: none;
+  font-weight: 700;
+  word-break: break-all;
+}
+
+.creator-contact-box .creator-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .creator-contact-box {
+    width: 100%;
+  }
+}
